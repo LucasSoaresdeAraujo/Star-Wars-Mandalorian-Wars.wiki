@@ -47,4 +47,87 @@ Na sua cintura havia uma suporte para algo que aparentava ser um livro. Lentamen
 -So-so...sou.
 -Ótimo, sou Mátia e vou te tirar daqui.
 
+O Guarda disparou outra rajada de tiros, o Jedi desviou todos com maestria. Mátia usou a força para tirar o blaster da mão do mandaloriano e arremesa-lo para longe
+-Maldito Jedi, como você entrou aqui?
+Ele desembanhava um sabre de beskar da bainha em sua cintura.
+-Me diga JEDI!.
+O Jedi não respondeu, tanto ele quanto Muller observaram calmamente enquanto o mandaloriano laranja, que havia retomado a consciência, se aproximava do guarda calmamente.
+Ele pegou o blaster que arremessou, se aproximou calmamente e enfiou o cano da arma em uma região específica da Jetpack do guarda.
+
+Ele disparou, e a Jetpack se acionou, fazendo com que o guarda decolla-se rumo ao teto. Batendo a Cabeça e ficando inconsciente.
+
+Mátia não compreendeu muito bem o que aconteceu, retomou a guarda dos sabres frente ao Mandaloriano que restou, em alerta.
+
+-Espere! Ele me salvou, ele não está com eles! Gritou Muller.
+-Isso é verdade mesmo? Perguntou Mátia.
+O Mandaloriano apontou para a cela de onde saiu, apontou para o guarda preso e o desmaiado enquanto falava:
+-Bem, tudo isso prova que eles não gostam de mim, e que eu não gosto deles.
+-E também não prova que você gosta da gente, não é? Perguntou Mátia.
+
+O Homem revestido de Beskar suspirou em tom de impacîencia.
+-Olha só, Você não sabe como se guiar nessa nave, você ter conseguido chegar aqui já foi muita coisa
+-A Força me guiou.
+-E ela te diz como sair daqui agora?
+-...Não...
+
+-Bem, eu sei como, mas não consigo sozinho. Vocês também não conseguem, eu proponho uma aliança, ao menos até estarmos longe daqui.
+
+Mátia olhou vagamente para o chão por alguns segundos. Em seguida fitou Muller. O Umbarano respondeu:
+-Bem...que escolha temos?
+
+O Mandaloriano Guiou Eles até o Armário de Armas, onde recuperou suas armas e jetpack, enquanto Muller recuperou seu Dinheiro. após isso, eles seguiram até o Hangar, Evitando mais guardas
+
+-Como Você chegou aqui? Tem uma nave? Perguntou o Mandaloriano ao Jedi.
+Não, Me infiltrei discretamente enquanto a nave estava em Umbara ainda. Vim de Coruscant até aqui por clandestinos.
+-Você é importante ein careca? Ele olhou para Muller
+Vou ignorar seu desrespeito porque salvou minha vida, acredto que minha Nave está no Hangar, Fui capturado enquanto saia da Orbita do Planeta
+-Um Princípe ia abandonar seu reino?
+-Não Mandaloriano, eu ia buscar ajuda com a república, só não sabia que eles já enviaram uma. Ele olhou para Mátia.
+-Essa não era bem minha miss- Opá!
+
+Eles deram de cara com um grande portão, com apenas um painel na Lateral.
+-Depois daqui é o Hangar, eu vou tentar Hackear, vigiem.
+
+Ele invadiu o sistema sem grandes dificuldades.O portão abriu lentamente.
+-Rápido, me aponta sua nave Umbarano! Disse o Mandaloriano.
+-É aquel- Puta Merda!.
+
+No meio do caminho, duas figuras surgiram, uma era gigante, carregava um martelo gigante, quando ele pousou o cabo no chão, eles conseguiram sentir um tremor.
+A Outra era mais magra, difícil distinguir se era um homem ou mulher. Uma lança furou o céu acima de sua cabeça. O Barulho inconfundível em toda a galaxia...Um sabre de luz na ponta de sua lança.
+
+-Não é possível. Exclamou Mátia -São...Siths
+-Pelo Visto não somos a única aliança Mandaloriana-Jedi, olha os capacetes. Disse O Mandaloriano
+
+
+
+
+
+
+-Vocês chegaram bem longe, quem diria, um diplomata, um mandaloriano e um Jedi se aliando...Vão entrar na minha lista de melhores presas, ein Oosgud
+-Pois é Osmudd hahahaha!
+
+-Jedi, você pega o magricela, eu pego o brutamontes ok?
+-Eu não sou capaz...
+-O que?
+-Eu na verdade sou apenas um Padawan...
+-Mas tem 2 sabres, faz alguma coisa!
+-Farei, Muller, me proteja por favor, Preciso que atrase eles Mandalori-
+-Ok, mas não vou aguentar muito.
+
+O Mandaloriano puxou sua lança de beskar, e ativou seu escudo ionizante, projetado de seu braço.
+Muller estava tenso, escoltando Mátia, enquanto ele sentava e meditava.
+-Força, preciso alcançar a Força...Mestre.
+
+O Mandaloriano foi arremessado longe após uma marreta do Thor. caindo em frente aos 2 aliados.
+
+
+O Sith mais magro lançou um raio em direção a eles. O Mandaloriano se encolheu, assim como Muller. Mátia permaneceu tranquilo, abriu os olhos e viu.
+Uma figura fantasmagórica surgiu, opaca, parecendo mal estar ali. Ela estendeu a mão e absorveu o raio com facilidade. Depois o devolveu em direção ao inimigo, o atingindo e o arremessando longe.
+
+
+-Você foi bem Padawan, agora, deixe eles comigo, fujam e venham até Coruscant, não vou conseguir sustentar essa forma por muito tempo.
+
+Era o Mestre Jedi Jinjar Binks.
+ 
+
 
