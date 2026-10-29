@@ -128,6 +128,72 @@ Uma figura fantasmagórica surgiu, opaca, parecendo mal estar ali. Ela estendeu 
 -Você foi bem Padawan, agora, deixe eles comigo, fujam e venham até Coruscant, não vou conseguir sustentar essa forma por muito tempo.
 
 Era o Mestre Jedi Jinjar Binks.
+
+Ele segurou os dois siths enquanto os outros fugiam. O Mandaloriano de laranja ativou sua jetpack, recuperada no armario de armas, e chegou a nave primeiro
+
+Os motores da nave se ativaram, e ela começou a levantar voo lentamente
+Foi quando Mátia e Muller alcançaram na
+Mas a porta de embarque estava fechada.
+-Mandaloriano! Abra essa porta agora. Gritou Mátia
+Alguns segundos de sileciosos se passaram
+Mátia sentiu a presença do Mestre binks se esvaindo, O Sith Mais magro já se virava na direção deles, emquanto o gordão levantava de um nocauteio
+-Eles nos traiu, atrás de mim Muller
+Mátia ativou seus sabres, foi quando a porta se abriu e uma rampa desceu.
+Muller olhou para o cockpit da Nave do Modelo Razor Quest
+O Mandaloriano gesticulava com pressa 
+"SUBAM!"
+-Mátia Vamos!
+-Você primeiro principe.
+Muller pulou e se agarrou na rampa, em seguida, subiu a rampa se arrastando.
+Mátia deu as costas para o Sith e saltou alto usando a força. O Sith lançou seu sabre para acerta-lo no ar, com uma  lamina ainda ativa, ele o rebateu com precisão e pousou na rampa
+A porta se fechou, e a nave disparou ao espaço.
+
+
+-Achei que você ia nos deixar! disse muller ofegando.
+Priorizei ligar a nave primeiro.
+-Te julguei mal, perdão.
+-Na verdade se o cara da lança pegasse vocês, em uma ultima hipotese, eu teria vazado sozinho, mas deu tudo certo.
+-Pois é...perai o que?
+
+ Naves inimigas vindo- alertava Mátia.
+Não tem nada no radar. Respondeu o mandaloriano.
+A força é mais precisa que qualquer radar, deviamos saltar para o hyper espaço imedia-
+BOOOOOOM!
+
+Um esquadrão de naves surgiu, avariando o motor esquerdo da Nave na primeira rajada de tiros.
+O mandaloriano esmurrou o painel de controle.
+-MERDA!
+-Os escudos não suportaram tudo, mas danificou o hyper drive, sem hyper espaço pra nós.
+
+As naves faziam uma manobra de retorno, se preparando para uma rajada de tiros que, dessa vez seria fatal.
+
+Muller: -E agora? não tem como despistar eles?.
+Mandaloriano: Tem um Planeta perto, vou tentar levar a nave até lá e pousar escondido
+Mátia, que ouvia a conversa com calma, sugeriu:
+Esse Planeta tem alguma base da reppublica? ou talvez um posto Jedi? precisamos de Ajuda.
+
+O Mandaloriano apertou alguns botoes no painel.
+-Não deve ter nada disso, É Tattooine, e SE SEGUREM!!!.
+Com muita dificuldade (e um dado de 17)
+Eles conseguiram pousar escondidos, porém , com o Hyper drive avriado, não iriam muito longe
+
+Mandaloriano:Eu e o Jedi vamos até uma cidade um pouco distante para conseguir peças para a nave, você vem majestade?
+Muller respondeu olhando vagamente para o nada.
+-Ehh...não posso...Eu fico cego sob a luz do Sol,
+
+Mandaloriano: O que?
+A espécie dele vive em um planeta peculiar, onde a escuridão domina, acabou afetando a evolução deles, disse o Jedi
+E a propósito, mandaloriano, ainda sou um Padawan.
+-Que seja, mas vamos deixar ele sozinho e cego aqui?
+
+-Eu só- Muller levantou
+Preciso que me leve, até o armario da nave
+Mátia o guiou até lá, ele ficava em uma parte da nave onde o sol não batia, então Muller pode ver Jabulani, seu astrômecanico de confiança religando 
+-Jabulani!
+-0110101001010 (lingua de droide)
+
+
+
  
 
 
