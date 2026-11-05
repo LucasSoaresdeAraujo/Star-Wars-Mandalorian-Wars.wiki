@@ -7,6 +7,7 @@ A historia é ambientada em um periodo próximo a velha republica.
 A republica Galática e os Jedi estão em guerra profunda contra os mandalorianos. O Estopim foi a revolta mandaloriana com a constante expansão da republica cada vez mais proxima de Mandalore, em retaliação, Eles tomaram um planeta de alto valor econômico para a republica, e seguiram aumentando território, até a ocupação do Planeta de Umbara, Lar Natal de um certo Princípe....
  # Abertura
 
+CÀPITULO 1
 A história começa em uma nave prisão mandaloriana, onde o príncipe de Umbara, Muller, é feito prisioneiro.
 
 -Quem é esse aí mesmo? perguntou um guarda mandaloriano.
@@ -163,19 +164,19 @@ BOOOOOOM!
 Um esquadrão de naves surgiu, avariando o motor esquerdo da Nave na primeira rajada de tiros.
 O mandaloriano esmurrou o painel de controle.
 -MERDA!
--Os escudos não suportaram tudo, mas danificou o hyper drive, sem hyper espaço pra nós.
+-Os escudos suportaram, mas danificaram o hyper drive, sem hyper espaço pra nós.
 
-As naves faziam uma manobra de retorno, se preparando para uma rajada de tiros que, dessa vez seria fatal.
+As naves faziam uma manobra de retorno, se preparando para uma rajada de tiros que, dessa vez, seria fatal.
 
 Muller: -E agora? não tem como despistar eles?.
 Mandaloriano: Tem um Planeta perto, vou tentar levar a nave até lá e pousar escondido
 Mátia, que ouvia a conversa com calma, sugeriu:
-Esse Planeta tem alguma base da reppublica? ou talvez um posto Jedi? precisamos de Ajuda.
+Esse Planeta tem alguma base da republica? ou talvez um posto Jedi? precisamos de Ajuda.
 
 O Mandaloriano apertou alguns botoes no painel.
 -Não deve ter nada disso, É Tattooine, e SE SEGUREM!!!.
 Com muita dificuldade (e um dado de 17)
-Eles conseguiram pousar escondidos, porém , com o Hyper drive avriado, não iriam muito longe
+Eles conseguiram pousar escondidos, porém , com o Hyper drive avariado, não iriam muito longe
 
 Mandaloriano:Eu e o Jedi vamos até uma cidade um pouco distante para conseguir peças para a nave, você vem majestade?
 Muller respondeu olhando vagamente para o nada.
@@ -186,11 +187,40 @@ A espécie dele vive em um planeta peculiar, onde a escuridão domina, acabou af
 E a propósito, mandaloriano, ainda sou um Padawan.
 -Que seja, mas vamos deixar ele sozinho e cego aqui?
 
--Eu só- Muller levantou
-Preciso que me leve, até o armario da nave
+-Eu só- Muller levantou.
+-Preciso que me leve até o armário da nave
 Mátia o guiou até lá, ele ficava em uma parte da nave onde o sol não batia, então Muller pode ver Jabulani, seu astrômecanico de confiança religando 
 -Jabulani!
 -0110101001010 (lingua de droide)
+Podem ir, Jabulani vai me fazer companhia, e ainda pode reparar a nave enquanto vocês buscam as peças.
+Peças? Indagou o Mandaloriano.
+-Eh... tem isso também, minha espécie desenvolveu um visor para podermos enxergar a luz do sol. Você poderia procurar as peças e se possível...forjar para mim?
+O mandaloriano observou o homem de aparência pálida e careca em sua frente. Concebendo ainda a cara de pau que ele teve de pedir isso.
+-Acho que você está confundindo nossa aliança de sobrevivencia com...amizade.
+Muller se sentiu intimidado, e como reação, colocou em ação seus dons diplomáticos.
+-Vamos lá! Nossa aliança pode te render mais que sobrevivência! Essa nave por exemplo.
+-O que tem?
+-Voc^e gostou dela não é?
+-...É.
+Se voCê conseguir levar eu e o Jedi para Coruscant...
+-Padawan! Reiterou Mátia.
+ -ela é sua, depois que eu pedir apoio no Senado para Umbara, ela não me fará falta.
+-Ok Então, vou ver o que eu e o Padawu achamos por lá.
+A Gratidão se evidenciou no Rosto do Umbarano.
+Obrigado, Senhor Mandaloriano
+
+Mátia observava toda essa negociação, ele aguardou o seu fim e disse:
+-Agora que nossas relações estão mais estreitas, acredito que o Senhor Mandaloriano nos deva algo.
+-Salvei suas vidas pilotando essa nave até aqui e ainda te devo algo?
+-Ei! A Nave é minha! Acrescentou Muller, mas o coitado foi ignorado.
+-Sm,o seu nome, Muller e eu já explicamos nossos nomes e objetivos. Ao menos seu nome poderia nos revelar
+
+O Mandaloriano abaixou levemente a cabeça, ele parecia encarar seu peitoral de beskar em formato semelhante a uma estrela, ele encarou os dois de volta e disse:
+-Meu nome é Avlis Kaltun, e meu objetivo é unicamente sobreviver em uma guerra que sou caçado pelos dois lados.
+Mátia olhou satisfeito para o agora nomeado companheiro.
+-Prazer Avlis. Vamos então?
+
+CÁPITULO 4
 
 
 
