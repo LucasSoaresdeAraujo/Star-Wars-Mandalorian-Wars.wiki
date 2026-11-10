@@ -222,6 +222,63 @@ Mátia olhou satisfeito para o agora nomeado companheiro.
 
 CÁPITULO 4
 
+No Caminho Mátia questionou Avlis, ainda inquieto com a forte presença da força em volta dele.
+-Avlis, posso te perguntar sobre seu passado?
+-Quer saber porquê eu estava preso?.
+-Sim.
+-Basicamente discordancia, apenas isso, nem todos os soldados seguem cegamente seu rei, Você segue assim o Jedi supremo?
+
+-Não, cleio que esse ser só exista em seu preconceito, mas obrigado pela confiança em expor algo assim.
+-Não se Acostume, e estamos chegando.
+
+
+Eles entraram em uma loja aparentemente de ferragens,observavam em busca de algo útil, quando foram interrompidos por uma voz...
+-Senhores, precisam de ajuda? Um garoto vestindo farrapos, com uma pele ressecada, caudas em sua cabeça e olhos negros.
+Avlis logo indagou
+-Um Nautalo? O que faz aqui garoto? seu planeta é muito longe daqui.
+-Sou um escravo, a guerra atingiu meu planeta...porém, os da sua espécie não se interessaram em mim, eu era muito pequeno, então me venderam como escravo
+-Ah...
+-Você veio me buscar? já estou grande o suficiente para minerar pra vocês?
+-Relaxa, não tenho nada haver com eles.
+O Garoto pareceu mais calmo.
+-Entendo... Como posso ajudar ent-
+WHIZZZZ!
+Uma criatura entrou na loja.
+-Eu deixei você tomando conta para ajudar os clientes, não para papear
+-O pequeno Nautolano começou a se tremer, mal conseguindo falar
+-e-e-eu..
+Avlis tomou a frente, e encarou a criatura, que andava apoiando suas supostas maos no chão, e os seus pés ao alto.
+-O Garoto estava me ajudando, preciso de um chip de hyper drive.
+-Hyper drive é...temos, a loja do Sebulba tem tudo! mas o preço vai ser tão pesado quanto um rancor sabe...
+-Quanto? pagamos o que for preciso.
+-15 mil créditos.
+-Denki Ferrik, eu quero só o hyper drive, não uma nave inteira!
+-É o que consigo fazer pra você, se não gostou pode voar espaço a fora com sua jetpack  não é hahahahaha.
+Avlis ficou ntidamente irritado, mas Mátia o segurou colocando a mão em seu ombro.
+-Se acalme, eu tenho 12 mil, meu mestre disse que situações assim são normais.
+-Ok...ok... eu tenho 3 mil comigo, fecha certinho...
+Sebulba recebeu a quantia pulando de alegra.
+-HAHAHAHAHA Whizzz! vá buscar a peça garoto!
+O Garoto correu até a dispensa rapido, enquanto o visor do mandaloriano o seguia.
+Ele voltou com o Hyper Drive.
+-Aqui senhor.
+-Valeu, Whiz.
+O pequeno Nautalo ficou surpreso, devia ser a primeira vez que diziam o seu nome sem ódio naquele planeta.
+Mátia já estava na porta.
+-Vamos, não podemos perder tempo.
+Avlis já ia saindo, deu olhada para trás, e viu Whiz varrendo a loja, claramente triste
+
+
+
+-Espere.
+Mátia percebeu algo diferente nele.
+Sebulba perguntou:
+-Diga homem de lata, quer mais alguma coisa?
+-O Garoto, quanto quer por ele?
+-Avlis, o que está fazendo? Nosso dinheiro já acabou.
+Sebulba entrou em combustão ali mesmo
+-HAHAHAHAHAHAHAH esse da só melhora!.
+
 
 
  
