@@ -5,9 +5,8 @@ Star Wars The Mandalorian Wars é um RPG de Star Wars (Óbvio né porra) desses 
 
 A historia é ambientada em um periodo próximo a velha republica.
 A republica Galática e os Jedi estão em guerra profunda contra os mandalorianos. O Estopim foi a revolta mandaloriana com a constante expansão da republica cada vez mais proxima de Mandalore, em retaliação, Eles tomaram um planeta de alto valor econômico para a republica, e seguiram aumentando território, até a ocupação do Planeta de Umbara, Lar Natal de um certo Princípe....
- # Abertura
 
-CÀPITULO 1
+# CÀPITULO 1
 A história começa em uma nave prisão mandaloriana, onde o príncipe de Umbara, Muller, é feito prisioneiro.
 
 -Quem é esse aí mesmo? perguntou um guarda mandaloriano.
@@ -31,12 +30,13 @@ Os dois guardas mandalorianos não perceberam o destino do Disparo, o que estava
 -ELE FUGIU!
 Não era necessario dizer isso, em frente a cela, um mandaloriano com uma armadura de cor alaranjada, com duas caudas saindo de 2 buracos na parte traseira de seu capacete, ele se virou, seu visor em formato de Estrela.
 O Guarda se deu conta, que o pior prisioneiro possível havia se soltado.
+## CAPITULO 2
 
--Devia ter te deixado só de capacete mesmo, você não tem mais nenhuma honra, exclamou em  tom de deboche o guarda
+-Devia ter te deixado só de capacete mesmo, você não tem mais nenhuma honra, exclamou em  tom de deboche o guarda.
 -É...devia mesmo. 
 
 O Mandaloriano laranja avançou com os braços prustados para a frente, se protegendo da rajada de tiros de blaster do guarda. Quando estava perto o suficiente, tentou socar o adversário, ele desviou e abraçou sua cintura, ligou sua jetpck e disparou em direção a parede.
-O Mandaloriano laaranja bateu com tudo e caiu imovel, claramente tonto. Muller, que saiu se arrastando da Cela, observou a cena com desespero e duvida "Eu torço pra esse cara ganhar?". Rapidamente chegou a conclusão que sim, até porque o guarda se virou em sua direção com furía.
+O Mandaloriano laranja bateu com tudo e caiu imovel, claramente tonto. Muller, que saiu se arrastando da Cela, observou a cena com desespero e duvida "Eu torço pra esse cara ganhar?". Rapidamente chegou a conclusão que sim, até porque o guarda se virou em sua direção com furía.
 -Isso é tudo culpa sua!!!
  A Arma mirando em sua cabeça, o gatilho foi puxado, ele apenas fechou os olhos, rezando para que ele errase o tiro.
 Alguns segundos se passaram, ele abriu os olhos lentamente, a primeira coisa que reparou foi uma luz, não... na verdade...Duas.
@@ -55,7 +55,7 @@ Ele desembanhava um sabre de beskar da bainha em sua cintura.
 O Jedi não respondeu, tanto ele quanto Muller observaram calmamente enquanto o mandaloriano laranja, que havia retomado a consciência, se aproximava do guarda calmamente.
 Ele pegou o blaster que arremessou, se aproximou calmamente e enfiou o cano da arma em uma região específica da Jetpack do guarda.
 
-Ele disparou, e a Jetpack se acionou, fazendo com que o guarda decolla-se rumo ao teto. Batendo a Cabeça e ficando inconsciente.
+Ele disparou, e a Jetpack se acionou, fazendo com que o guarda decola-se rumo ao teto. Batendo a Cabeça e ficando inconsciente.
 
 Mátia não compreendeu muito bem o que aconteceu, retomou a guarda dos sabres frente ao Mandaloriano que restou, em alerta.
 
@@ -77,6 +77,7 @@ Mátia olhou vagamente para o chão por alguns segundos. Em seguida fitou Muller
 -Bem...que escolha temos?
 
 O Mandaloriano Guiou Eles até o Armário de Armas, onde recuperou suas armas e jetpack, enquanto Muller recuperou seu Dinheiro. após isso, eles seguiram até o Hangar, Evitando mais guardas
+# CAPITULO 3
 
 -Como Você chegou aqui? Tem uma nave? Perguntou o Mandaloriano ao Jedi.
 Não, Me infiltrei discretamente enquanto a nave estava em Umbara ainda. Vim de Coruscant até aqui por clandestinos.
@@ -129,6 +130,7 @@ Uma figura fantasmagórica surgiu, opaca, parecendo mal estar ali. Ela estendeu 
 -Você foi bem Padawan, agora, deixe eles comigo, fujam e venham até Coruscant, não vou conseguir sustentar essa forma por muito tempo.
 
 Era o Mestre Jedi Jinjar Binks.
+# Capitulo 4
 
 Ele segurou os dois siths enquanto os outros fugiam. O Mandaloriano de laranja ativou sua jetpack, recuperada no armario de armas, e chegou a nave primeiro
 
@@ -163,7 +165,7 @@ BOOOOOOM!
 
 Um esquadrão de naves surgiu, avariando o motor esquerdo da Nave na primeira rajada de tiros.
 O mandaloriano esmurrou o painel de controle.
--MERDA!
+-DENKI Ferrik!
 -Os escudos suportaram, mas danificaram o hyper drive, sem hyper espaço pra nós.
 
 As naves faziam uma manobra de retorno, se preparando para uma rajada de tiros que, dessa vez, seria fatal.
